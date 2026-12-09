@@ -1,0 +1,21 @@
+{
+  "name": "Chess Coach",
+  "short_name": "Chess Coach",
+  "description": "Play bots from 600 to 2200, get a coach review after every game, and learn openings, middlegame plans and tactics. Works offline.",
+  "id": "./index.html",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#f3f5f8",
+  "theme_color": "#12557f",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["games", "education"],
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
